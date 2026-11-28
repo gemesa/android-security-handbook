@@ -2,6 +2,7 @@ package com.example.test;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
@@ -12,8 +13,12 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import java.io.InputStream;
+import java.nio.ByteBuffer;
 import java.util.ArrayList;
 import java.util.List;
+
+import dalvik.system.InMemoryDexClassLoader;
 
 
 public class MainActivity extends AppCompatActivity {
@@ -22,6 +27,9 @@ public class MainActivity extends AppCompatActivity {
     private TextView certText;
 
     private TextView jniText;
+
+    static ClassLoader hiddenLoader;
+    static Object hidden;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -45,6 +53,15 @@ public class MainActivity extends AppCompatActivity {
 
         jniText = findViewById(R.id.jniText);
         jniText.setText(Test.stringFromNative());
+
+        try (InputStream in = getAssets().open("hidden.dex")) {
+            byte[] bytes = in.readAllBytes();   // API 33+
+            hiddenLoader = new InMemoryDexClassLoader(ByteBuffer.wrap(bytes), getClassLoader());
+            hidden = hiddenLoader.loadClass("com.example.plugin.Hidden")
+                    .getDeclaredConstructor().newInstance();
+        } catch (Exception e) {
+            Log.e("test", "load failed", e);
+        }
     }
 
     private void onFetchClicked(View v) {

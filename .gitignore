@@ -21,4 +21,5 @@ test/test-app/omvll-logs/
 *.so
 *.jar
 *.dex
-
+*.class
+!test/test-app/app/src/main/assets/hidden.dex
