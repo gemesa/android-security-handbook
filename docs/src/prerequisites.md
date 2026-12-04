@@ -111,6 +111,8 @@ Build from source (original version):
 - https://github.com/android/ndk/wiki/Unsupported-Downloads
 
 ```
+$ sudo dnf install libstdc++-static glibc-static
+$ sudo dnf install python3-setuptools
 $ android sdk install "ndk;29.0.14206865"
 $ echo 'export ANDROID_NDK_ROOT=$ANDROID_HOME/ndk/29.0.14206865' >> ~/.zshrc
 $ git clone https://github.com/frida/frida.git
