@@ -119,11 +119,11 @@ $ git clone https://github.com/frida/frida.git
 $ git submodule update --init --recursive
 $ mkdir build-android-arm64
 $ cd build-android-arm64
-$ ../configure --enable-gadget --enable-server --host=android-arm64
+$ ../configure --enable-gadget --enable-server --enable-symbols --host=android-arm64
 $ make
 $ mkdir build-android-x86_64
 $ cd build-android-x86_64
-$ ../configure --enable-gadget --enable-server --host=android-x86_64
+$ ../configure --enable-gadget --enable-server --enable-symbols --host=android-x86_64
 $ make
 ```
 
