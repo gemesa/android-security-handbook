@@ -1,7 +1,19 @@
 package com.example.plugin;
 
 public class Hidden {
+    public String name = "hidden";
+    private String key = "k3y";
+    private static int instances = 0;
+
+    public Hidden() {
+        instances++;
+    }
+
     public String secret() {
         return "secret";
+    }
+
+    private static int check(int x) {
+        return x * 2;
     }
 }
