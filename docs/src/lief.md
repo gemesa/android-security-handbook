@@ -64,7 +64,7 @@ $ readelf -d libnative-lib.so | grep NEEDED
  0x0000000000000001 (NEEDED)             Shared library: [libc.so]
 $ python docs/src/scripts/lief/frida-gadget.py
 $ readelf -d libnative-lib.so | grep NEEDED   
- 0x0000000000000001 (NEEDED)             Shared library: [libgadget.so.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgadget.so]
  0x0000000000000001 (NEEDED)             Shared library: [libm.so]
  0x0000000000000001 (NEEDED)             Shared library: [libdl.so]
  0x0000000000000001 (NEEDED)             Shared library: [libc.so]
