@@ -2,7 +2,7 @@
 
 ## Use case
 
-Dynamically instrument the target application 
+Dynamically instrument the target application.
 
 ## Explanation
 
