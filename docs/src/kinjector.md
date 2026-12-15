@@ -2,7 +2,7 @@
 
 ## Use case
 
-A kernel-assisted shared-library injector for Android. Loads any `.so` into a target process without `ptrace`, in-process `dlopen` or visible traces in `/proc/<pid>/maps`. 
+A kernel-assisted shared-library [injector](https://github.com/aimardcr/KInjector) for Android. Loads any `.so` into a target process without `ptrace`, in-process `dlopen` or visible traces in `/proc/<pid>/maps`. 
 
 ## Explanation
 
