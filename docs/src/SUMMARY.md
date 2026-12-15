@@ -26,6 +26,10 @@
 - [Memory dumping](./memory-dumping.md)
 - [Memory search](./memory-search.md)
 
+# Injection
+
+- [KInjector](./kinjector.md)
+
 # Instrumentation
 
 - [LIEF](./lief.md)
