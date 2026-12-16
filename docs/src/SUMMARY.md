@@ -23,6 +23,7 @@
 # Dynamic analysis
 
 - [`frida`](./frida.md)
+- [r2frida](./r2frida.md)
 - [Memory dumping](./memory-dumping.md)
 - [Memory search](./memory-search.md)
 

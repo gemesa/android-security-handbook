@@ -252,6 +252,13 @@ $ radare2/sys/install.sh
 References:
 - <https://github.com/radareorg/radare2/blob/master/INSTALL.md>
 
+## r2frida
+
+```
+$ git clone https://github.com/nowsecure/r2frida/
+$ make && make user-install
+```
+
 ## VirtualBox
 
 ```
