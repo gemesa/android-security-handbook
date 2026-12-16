@@ -49,7 +49,7 @@ Hook a native function ([`connect`](https://man7.org/linux/man-pages/man2/connec
 ```
 $ frida-trace -U -p 5027 -i "connect"
 Instrumenting...                                                        
-connect: Auto-generated handler at "/home/gemesa/git-repos/android-security-handbook/__handlers__/libc.so/connect.js"
+connect: Auto-generated handler at "/home/gemesa/git-repos/mobile-security-handbook/__handlers__/libc.so/connect.js"
 Started tracing 1 function. Web UI available at http://localhost:44493/ 
 Tip: Luma, the official Frida app, has frida-trace built in — with a Monaco handler editor and instruction-level tracing you can diff across runs. https://luma.frida.re/
            /* TID 0x1405 */
@@ -58,7 +58,7 @@ Tip: Luma, the official Frida app, has frida-trace built in — with a Monaco ha
  35938 ms     | connect(sockfd=0x103, addr=0x73acaabdb69e, addrlen=0x6e)
 ...
 ```
-`/home/gemesa/git-repos/android-security-handbook/__handlers__/libc.so/connect.js`:
+`/home/gemesa/git-repos/mobile-security-handbook/__handlers__/libc.so/connect.js`:
 
 ```js
 /*
@@ -83,7 +83,7 @@ Hook a Java function ([`android.net.Uri!parse`](https://developer.android.com/re
 ```
 $ frida-trace -U -p 5027 -j 'android.net.Uri!parse'
 Instrumenting...                                                        
-Uri.parse: Auto-generated handler at "/home/gemesa/git-repos/android-security-handbook/__handlers__/android.net.Uri/parse.js"
+Uri.parse: Auto-generated handler at "/home/gemesa/git-repos/mobile-security-handbook/__handlers__/android.net.Uri/parse.js"
 Started tracing 1 function. Web UI available at http://localhost:41025/ 
 Tip: Luma, the official Frida app, has frida-trace built in — with a Monaco handler editor and instruction-level tracing you can diff across runs. https://luma.frida.re/
            /* TID 0x13a3 */
@@ -92,7 +92,7 @@ Tip: Luma, the official Frida app, has frida-trace built in — with a Monaco ha
 ...
 ```
 
-`/home/gemesa/git-repos/android-security-handbook/__handlers__/android.net.Uri/parse.js`:
+`/home/gemesa/git-repos/mobile-security-handbook/__handlers__/android.net.Uri/parse.js`:
 
 ```js
 /*

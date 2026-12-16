@@ -62,4 +62,4 @@ $ cat memdump_5542/dumpmem.log | grep -E "0*2000000-0*e000000 rw-p"
 {{#include ../../src/mkrule/src/main.rs}}
 ```
 
-[View on GitHub](https://github.com/gemesa/android-security-handbook/blob/main/src/mkrule/src/main.rs).
+[View on GitHub](https://github.com/gemesa/mobile-security-handbook/blob/main/src/mkrule/src/main.rs).

@@ -4,7 +4,7 @@
 [Prerequisites](./prerequisites.md)
 [References](./references.md)
 
-# Rooting
+# [Android] Rooting
 
 - [Pixel 6a](./pixel-6a.md)
 - [Samsung S10e](./s10e.md)
@@ -14,22 +14,22 @@
 
 # Static analysis
 
-- [`apktool`](apktool.md)
-- [JADX](./jadx.md)
+- [Android] [`apktool`](apktool.md)
+- [Android] [JADX](./jadx.md)
 - [Ghidra](./ghidra.md)
 - [radare2](./radare2.md)
-- [dex2jar](./dex2jar.md)
+- [Android] [dex2jar](./dex2jar.md)
 
 # Dynamic analysis
 
 - [`frida`](./frida.md)
 - [r2frida](./r2frida.md)
-- [Memory dumping](./memory-dumping.md)
-- [Memory search](./memory-search.md)
+- [Android] [Memory dumping](./memory-dumping.md)
+- [Android] [Memory search](./memory-search.md)
 
 # Injection
 
-- [KInjector](./kinjector.md)
+- [Android] [KInjector](./kinjector.md)
 
 # Instrumentation
 
@@ -38,11 +38,11 @@
 # Network traffic inspection
 
 - [Burp](./burp.md)
-- [PCAPdroid](./pcapdroid.md)
+- [Android] [PCAPdroid](./pcapdroid.md)
 
 # Obfuscation
 
-- [R8](./r8.md)
+- [Android] [R8](./r8.md)
 - [obfuscator-llvm (ollvm)](./obfuscator-llvm.md)
 - [o-mvll](./o-mvll.md)
 - [Phantom pass](./phantom-pass.md)
@@ -56,11 +56,11 @@
 - [msynth - MBA (ollvm)](./msynth-ollvm.md)
 - [miasm](./miasm.md)
 
-# eBPF
+# [Android] eBPF
 
 - [bpftrace](./bpftrace.md)
 - [stackplz](./stackplz.md)
 
 # Testing
 
-- [Test app](./test-app.md)
+- [Android] [Test app](./test-app.md)

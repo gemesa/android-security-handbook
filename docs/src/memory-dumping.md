@@ -53,4 +53,4 @@ Resuming PIDs: [5542, 5985]
 {{#include ../../src/dumpmem/src/main.rs}}
 ```
 
-[View on GitHub](https://github.com/gemesa/android-security-handbook/blob/main/src/dumpmem/src/main.rs).
+[View on GitHub](https://github.com/gemesa/mobile-security-handbook/blob/main/src/dumpmem/src/main.rs).

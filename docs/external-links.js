@@ -1,5 +1,5 @@
 const isLocal = ["localhost", "127.0.0.1"].includes(location.hostname);
-const BOOK = isLocal ? "/" : "/android-security-handbook/";
+const BOOK = isLocal ? "/" : "/mobile-security-handbook/";
 
 document.querySelectorAll("a[href]").forEach((a) => {
   const url = new URL(a.href);
