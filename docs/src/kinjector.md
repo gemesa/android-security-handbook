@@ -50,4 +50,4 @@ Thank you for using Frida!
 ```
 
 References:
-- https://github.com/aimardcr/KInjector/pull/2
+- <https://github.com/aimardcr/KInjector/pull/2>
