@@ -14,22 +14,22 @@
 
 # Static analysis
 
-- [Android] [`apktool`](apktool.md)
-- [Android] [JADX](./jadx.md)
+- [[Android] `apktool`](apktool.md)
+- [[Android] JADX](./jadx.md)
 - [Ghidra](./ghidra.md)
 - [radare2](./radare2.md)
-- [Android] [dex2jar](./dex2jar.md)
+- [[Android] dex2jar](./dex2jar.md)
 
 # Dynamic analysis
 
 - [`frida`](./frida.md)
 - [r2frida](./r2frida.md)
-- [Android] [Memory dumping](./memory-dumping.md)
-- [Android] [Memory search](./memory-search.md)
+- [[Android] Memory dumping](./memory-dumping.md)
+- [[Android] Memory search](./memory-search.md)
 
 # Injection
 
-- [Android] [KInjector](./kinjector.md)
+- [[Android] KInjector](./kinjector.md)
 
 # Instrumentation
 
@@ -38,11 +38,11 @@
 # Network traffic inspection
 
 - [Burp](./burp.md)
-- [Android] [PCAPdroid](./pcapdroid.md)
+- [[Android] PCAPdroid](./pcapdroid.md)
 
 # Obfuscation
 
-- [Android] [R8](./r8.md)
+- [[Android] R8](./r8.md)
 - [obfuscator-llvm (ollvm)](./obfuscator-llvm.md)
 - [o-mvll](./o-mvll.md)
 - [Phantom pass](./phantom-pass.md)
@@ -63,4 +63,4 @@
 
 # Testing
 
-- [Android] [Test app](./test-app.md)
+- [[Android] Test app](./test-app.md)
