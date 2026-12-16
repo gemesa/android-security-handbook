@@ -12,6 +12,10 @@
 - [KernelSU/KernelSU-Next](./kernelsu.md)
 - [Magisk](./magisk.md)
 
+# [iOS] Jailbreaking
+
+- [iPhone 6s](./iphone-6s.md)
+
 # Static analysis
 
 - [[Android] `apktool`](apktool.md)
